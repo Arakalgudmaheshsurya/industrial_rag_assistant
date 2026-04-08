@@ -1,0 +1,17 @@
+[
+  {
+    "chunk_id": 0,
+    "source": "safety_protocol.txt",
+    "text": "Technicians must isolate power before inspecting rotating equipment. Personal protective equipment includes gloves, eye protection, and steel-toe boots. In case of overheating, operators must notify the control room and log the event within 15 minutes."
+  },
+  {
+    "chunk_id": 1,
+    "source": "incident_report.txt",
+    "text": "On March 14, pump unit A12 exceeded the vibration threshold during normal operation. Operators initiated shutdown procedures and reported abnormal bearing temperature. Maintenance confirmed early-stage bearing wear."
+  },
+  {
+    "chunk_id": 2,
+    "source": "maintenance_manual.txt",
+    "text": "Pump inspection should be performed every 30 days. Any vibration level above 4.5 mm/s requires immediate shutdown and diagnostic review. Bearings should be replaced every 180 operating days unless thermal anomalies are detected earlier."
+  }
+]

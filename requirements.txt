@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+faiss-cpu
+sentence-transformers
+numpy
+openai
+python-multipart
+pypdf

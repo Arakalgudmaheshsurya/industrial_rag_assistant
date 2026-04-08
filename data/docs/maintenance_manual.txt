@@ -1,0 +1,1 @@
+Pump inspection should be performed every 30 days. Any vibration level above 4.5 mm/s requires immediate shutdown and diagnostic review. Bearings should be replaced every 180 operating days unless thermal anomalies are detected earlier.
